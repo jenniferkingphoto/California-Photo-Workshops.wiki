@@ -1,0 +1,1 @@
+Practical knowledge always plays a significant role in differentiating the work of photographers. If you are eagerly waiting for an opportunity to work with world renowned photographers at real location and update the photography knowledge, join the upcoming California photo workshops from Jennifer King Photography Workshops. https://www.jenniferkingphoto.com/
